@@ -11,8 +11,8 @@
 | Projet | Ce que j'ai fait | Outils |
 | --- | --- | --- |
 | **Défense active ICS/OT** (stage OCP, 2026) | Attaque Modbus TCP en laboratoire simulé, puis IPS comportemental qui remet le procédé en sécurité | Python, GRFICSv2, Wireshark, Kali Linux |
-| **Serveur web sécurisé dans le cloud** (PFE de DUT, en binôme, 2026) | VM Azure protégée par plusieurs couches : NSG, pare-feu, HTTPS, Fail2Ban | Azure, Ubuntu, Nginx, OpenSSL |
-| **Application multi-conteneurs** (en binôme, 2026) | API et base de données, volumes persistants, builds multi-stage, test d'élasticité | Docker, Docker Compose, Flask, Redis |
+| **Serveur web sécurisé dans le cloud** (PFE de DUT, 2026) | VM Azure protégée par plusieurs couches : NSG, pare-feu, HTTPS, Fail2Ban | Azure, Ubuntu, Nginx, OpenSSL |
+| **Application multi-conteneurs** (2026) | API et base de données, volumes persistants, builds multi-stage, test d'élasticité | Docker, Docker Compose, Flask, Redis |
 | **Jeu de labyrinthe** (2026) | Participation au développement : génération DFS, résolution animée A* comparée à BFS, mode jeu au clavier | Python |
 | **Durcissement d'un serveur Linux** (2026) | Comptes, sudo, pare-feu, journaux et réponse à un incident simulé | Rocky Linux, firewalld, SELinux |
 
